@@ -202,7 +202,7 @@
   <LetterTextGenesImplanted>{CASTER_nameDef}(이)가 {CASTER_possessive} 변형이식체의 복제본을 {TARGET_nameDef}에 이식하여 모든 변형이식체를 {TARGET_objective}에 전달했습니다.\n\n{TARGET_nameDef}(은)는 다음 {COMADURATION} 동안 변형이식 혼수상태에 있을 것입니다. 동시에 {TARGET_possessive} 변경 사항에 맞게 조정됩니다.\n\n{CASTER_nameDef}(은)는 다음 {SHOCKDURATION} 동안 유전자 상실 충격을 겪을 것입니다. {CASTER_possessive} 유전자도 다시 자라야 합니다. 이 과정은 시간이 걸립니다. {CASTER_possessive} 유전자가 다시 자라기 전에 {CASTER_nameDef}(이)가 {CASTER_possessive} 변형이식체를 다시 이식하면 {CASTER_pronoun}(은)는 죽습니다.</LetterTextGenesImplanted>
   
   <!-- EN: A baby named {PAWN_nameDef} from {PAWN_factionName} is crashing in a transport pod nearby.\n\nYou may choose to adopt {PAWN_objective} with the 'adopt' command or ignore {PAWN_objective}. -->
-  <RefugeePodCrashBaby>{PAWN_factionName}의 {PAWN_nameDef}(이)라는 이름의 아기가 탄 수송 포드가 근처에 추락했습니다.\n\n'입양' 명령으로 {PAWN_objective}를 입양하거나 {PAWN_objective} 무시하도록 선택할 수 있습니다.</RefugeePodCrashBaby>
+  <RefugeePodCrashBaby>{PAWN_factionName}의 {PAWN_nameDef}(이)라는 이름의 아기가 탄 수송 포드가 근처에 추락했습니다.\n\n'입양' 명령으로 {PAWN_objective} 입양하거나 무시하도록 선택할 수 있습니다.</RefugeePodCrashBaby>
   <!-- EN: The body of {PAWN_nameDef}'s deceased parent is contained within the transport pod as well. -->
   <RefugeePodCrashBabyHasParent>{PAWN_nameDef}의 돌아가신 부모의 시체도 수송 포드에 같이 있습니다.</RefugeePodCrashBabyHasParent>
 
